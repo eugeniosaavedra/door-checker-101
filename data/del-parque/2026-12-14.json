@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-14",
+  "motel": {
+    "slug": "del-parque",
+    "nombre": "Del Parque",
+    "motel_id": 192
+  },
+  "generated": "2026-12-21 23:50",
+  "summary": {
+    "total_matched": 12,
+    "total_door_only": 0,
+    "total_occ_only": 1,
+    "total_co_alert": 1,
+    "total_continuacion": 0,
+    "total_open_alert": 0,
+    "total_late_close": 0,
+    "total_late_reg": 0,
+    "total_aseo": 1,
+    "alert_count": 1
+  },
+  "rows": [
+    {
+      "room": "15 Aire",
+      "status": "ok",
+      "door_start": "13:13",
+      "door_end": "16:09",
+      "duration_min": 175.3,
+      "occ_start": "13:15",
+      "occ_end": "16:40",
+      "tipo": "Sin Reserva",
+      "payment": "efectivo",
+      "ci_diff": -1.1,
+      "co_diff": -30.8,
+      "co_alert": false
+    },
+    {
+      "room": "15 Aire",
+      "status": "ok",
+      "door_start": "22:09",
+      "door_end": "00:36",
+      "duration_min": 147.1,
+      "occ_start": "22:10",
+      "occ_end": "00:58",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": -0.2,
+      "co_diff": -21.1,
+      "co_alert": false
+    },
+    {
+      "room": "16",
+      "status": "co_alert",
+      "door_start": "08:06",
+      "door_end": "09:50",
+      "duration_min": 104.6,
+      "occ_start": "08:06",
+      "occ_end": "11:31",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": 0.2,
+      "co_diff": -100.2,
+      "co_alert": true
+    },
+    {
+      "room": "16",
+      "status": "ok",
+      "door_start": "13:51",
+      "door_end": "16:32",
+      "duration_min": 161.3,
+      "occ_start": "13:49",
+      "occ_end": "16:41",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": 2.5,
+      "co_diff": -8.2,
+      "co_alert": false
+    },
+    {
+      "room": "25",
+      "status": "occ_only",
+      "door_start": null,
+      "door_end": null,
+      "duration_min": null,
+      "occ_start": "14:09",
+      "occ_end": "15:12",
+      "tipo": "Express",
+      "payment": "efectivo",
+      "ci_diff": null,
+      "co_diff": null,
+      "co_alert": false
+    },
+    {
+      "room": "26 Aire",
+      "status": "ok",
+      "door_start": "07:03",
+      "door_end": "12:50",
+      "duration_min": 346.9,
+      "occ_start": "07:01",
+      "occ_end": "13:14",
+      "tipo": "Express",
+      "payment": "tarjeta",
+      "ci_diff": 2.5,
+      "co_diff": -23.4,
+      "co_alert": false
+    },
+    {
+      "room": "26 Aire",
+      "status": "ok",
+      "door_start": "22:19",
+      "door_end": "07:03",
+      "duration_min": 524.2,
+      "occ_start": "22:18",
+      "occ_end": "07:13",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": 1.7,
+      "co_diff": -9.1,
+      "co_alert": false
+    },
+    {
+      "room": "27 Aire",
+      "status": "ok",
+      "door_start": "13:23",
+      "door_end": "16:04",
+      "duration_min": 161.3,
+      "occ_start": "13:23",
+      "occ_end": "15:49",
+      "tipo": "Sin Reserva",
+      "payment": "efectivo",
+      "ci_diff": 0.5,
+      "co_diff": 15.8,
+      "co_alert": false
+    },
+    {
+      "room": "27 Aire",
+      "status": "ok",
+      "door_start": "18:18",
+      "door_end": "20:45",
+      "duration_min": 146.9,
+      "occ_start": "18:42",
+      "occ_end": "20:46",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": -23.3,
+      "co_diff": -0.5,
+      "co_alert": false
+    },
+    {
+      "room": "28 Aire",
+      "status": "ok",
+      "door_start": "20:24",
+      "door_end": "22:01",
+      "duration_min": 96.6,
+      "occ_start": "20:24",
+      "occ_end": "22:03",
+      "tipo": "Sin Reserva",
+      "payment": "efectivo",
+      "ci_diff": 0.8,
+      "co_diff": -1.6,
+      "co_alert": false
+    },
+    {
+      "room": "36 Aire",
+      "status": "ok",
+      "door_start": "23:49",
+      "door_end": "08:40",
+      "duration_min": 531.3,
+      "occ_start": "23:40",
+      "occ_end": "08:41",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": 9.2,
+      "co_diff": -0.5,
+      "co_alert": false
+    },
+    {
+      "room": "41 Aire",
+      "status": "ok",
+      "door_start": "13:17",
+      "door_end": "18:57",
+      "duration_min": 339.7,
+      "occ_start": "13:14",
+      "occ_end": "19:02",
+      "tipo": "Express",
+      "payment": "mp",
+      "ci_diff": 2.6,
+      "co_diff": -4.8,
+      "co_alert": false
+    },
+    {
+      "room": "41 Aire",
+      "status": "aseo",
+      "door_start": "19:45",
+      "door_end": "20:03",
+      "duration_min": 18.2,
+      "tras": "19:02",
+      "tras_min": 43.6,
+      "occ_start": null,
+      "occ_end": null,
+      "tipo": null,
+      "payment": null,
+      "ci_diff": null,
+      "co_diff": null,
+      "co_alert": false
+    },
+    {
+      "room": "42 Aire",
+      "status": "ok",
+      "door_start": "22:56",
+      "door_end": "07:17",
+      "duration_min": 501.7,
+      "occ_start": "22:53",
+      "occ_end": "07:22",
+      "tipo": "Sin Reserva",
+      "payment": "tarjeta",
+      "ci_diff": 3.1,
+      "co_diff": -4.2,
+      "co_alert": false
+    }
+  ],
+  "eventos": {
+    "45": {
+      "cierres": [
+        [
+          "2026-12-15 04:08",
+          null,
+          0.0
+        ]
+      ],
+      "ventas": []
+    },
+    "44 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 22:55",
+          "2026-12-14 22:55",
+          0.6
+        ],
+        [
+          "2026-12-15 04:08",
+          null,
+          0.0
+        ]
+      ],
+      "ventas": []
+    },
+    "26 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 07:03",
+          "2026-12-14 12:50",
+          346.9
+        ],
+        [
+          "2026-12-14 22:19",
+          "2026-12-15 07:03",
+          524.2
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 07:01",
+          "2026-12-14 13:14",
+          "Express",
+          "tarjeta"
+        ],
+        [
+          "2026-12-14 22:18",
+          "2026-12-15 07:13",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "28 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 20:24",
+          "2026-12-14 22:01",
+          96.6
+        ],
+        [
+          "2026-12-15 13:17",
+          null,
+          5.6
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 20:24",
+          "2026-12-14 22:03",
+          "Sin Reserva",
+          "efectivo"
+        ]
+      ]
+    },
+    "35": {
+      "cierres": [
+        [
+          "2026-12-13 23:00",
+          "2026-12-15 10:20",
+          2120.5
+        ]
+      ],
+      "ventas": []
+    },
+    "27 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 13:23",
+          "2026-12-14 16:04",
+          161.3
+        ],
+        [
+          "2026-12-14 18:18",
+          "2026-12-14 20:45",
+          146.9
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 13:23",
+          "2026-12-14 15:49",
+          "Sin Reserva",
+          "efectivo"
+        ],
+        [
+          "2026-12-14 18:42",
+          "2026-12-14 20:46",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "42 Aire": {
+      "cierres": [
+        [
+          "2026-12-13 23:00",
+          "2026-12-14 03:08",
+          248.1
+        ],
+        [
+          "2026-12-14 22:56",
+          "2026-12-15 07:17",
+          501.7
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-13 22:05",
+          "2026-12-14 08:59",
+          "Sin Reserva",
+          "efectivo"
+        ],
+        [
+          "2026-12-14 22:53",
+          "2026-12-15 07:22",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "39 Aire": {
+      "cierres": [],
+      "ventas": []
+    },
+    "18": {
+      "cierres": [
+        [
+          "2026-12-15 10:25",
+          "2026-12-15 11:05",
+          40.0
+        ]
+      ],
+      "ventas": []
+    },
+    "36 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 23:49",
+          "2026-12-15 08:40",
+          531.3
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 23:40",
+          "2026-12-15 08:41",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "29 Aire": {
+      "cierres": [
+        [
+          "2026-12-15 10:07",
+          "2026-12-15 12:33",
+          146.3
+        ]
+      ],
+      "ventas": []
+    },
+    "41 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 13:17",
+          "2026-12-14 18:57",
+          339.7
+        ],
+        [
+          "2026-12-14 19:45",
+          "2026-12-14 20:03",
+          18.2
+        ],
+        [
+          "2026-12-15 04:02",
+          "2026-12-15 13:42",
+          580.0
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 13:14",
+          "2026-12-14 19:02",
+          "Express",
+          "mp"
+        ]
+      ]
+    },
+    "25": {
+      "cierres": [
+        [
+          "2026-12-13 23:00",
+          "2026-12-14 15:12",
+          972.1
+        ],
+        [
+          "2026-12-15 11:58",
+          null,
+          80.6
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 14:09",
+          "2026-12-14 15:12",
+          "Express",
+          "efectivo"
+        ]
+      ]
+    },
+    "37 Aire": {
+      "cierres": [
+        [
+          "2026-12-15 02:35",
+          "2026-12-15 07:32",
+          297.2
+        ]
+      ],
+      "ventas": []
+    },
+    "16": {
+      "cierres": [
+        [
+          "2026-12-14 08:06",
+          "2026-12-14 09:50",
+          104.6
+        ],
+        [
+          "2026-12-14 13:51",
+          "2026-12-14 16:32",
+          161.3
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 08:06",
+          "2026-12-14 11:31",
+          "Sin Reserva",
+          "tarjeta"
+        ],
+        [
+          "2026-12-14 13:49",
+          "2026-12-14 16:41",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "17": {
+      "cierres": [],
+      "ventas": []
+    },
+    "38": {
+      "cierres": [
+        [
+          "2026-12-15 11:24",
+          "2026-12-15 13:14",
+          110.4
+        ]
+      ],
+      "ventas": []
+    },
+    "15 Aire": {
+      "cierres": [
+        [
+          "2026-12-14 13:13",
+          "2026-12-14 16:09",
+          175.3
+        ],
+        [
+          "2026-12-14 22:09",
+          "2026-12-15 00:36",
+          147.1
+        ]
+      ],
+      "ventas": [
+        [
+          "2026-12-14 13:15",
+          "2026-12-14 16:40",
+          "Sin Reserva",
+          "efectivo"
+        ],
+        [
+          "2026-12-14 22:10",
+          "2026-12-15 00:58",
+          "Sin Reserva",
+          "tarjeta"
+        ]
+      ]
+    },
+    "43": {
+      "cierres": [
+        [
+          "2026-12-15 04:08",
+          null,
+          0.0
+        ]
+      ],
+      "ventas": []
+    }
+  }
+}
